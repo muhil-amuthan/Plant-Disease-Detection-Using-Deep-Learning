@@ -1,5 +1,14 @@
 # 🌿 Plant Disease Detection Using Deep Learning
 
+> **In one minute:** A web application that analyzes uploaded plant-leaf images with a CNN-based model and presents a predicted disease with supporting guidance.
+>
+> **Who this is for:** Learners and developers exploring computer vision and AI-assisted agriculture.
+>
+> **Quick start:** Set up the Python dependencies and launch the Flask application; model and dataset requirements should be checked in the source before running.
+>
+> **Explore:** Start with the features and workflow below, then follow the setup instructions before running the project.
+
+
 A modern deep learning-powered web application that accurately detects plant diseases from leaf images. The system leverages a trained deep learning model to identify diseases and provides detailed insights, including prediction confidence, disease severity, recommended treatments, and preventive measures to help farmers, gardeners, and researchers make informed decisions.
 
 ## ✨ Features
