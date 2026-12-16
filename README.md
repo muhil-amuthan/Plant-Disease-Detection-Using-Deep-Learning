@@ -6,6 +6,12 @@
 - **Source Code:** [GitHub Repository](https://github.com/muhil-amuthan/Plant-Disease-Detection-Using-Deep-Learning)
 - **Portfolio:** [Muhil Amuthan Portfolio](https://muhil-dev.vercel.app)
 
+## 🔗 Project Links
+
+- **Live Demo:** Not publicly deployed yet. Use the local setup instructions in this README.
+- **Source Code:** [GitHub Repository](https://github.com/muhil-amuthan/Plant-Disease-Detection-Using-Deep-Learning)
+- **Portfolio:** [Muhil Amuthan Portfolio](https://muhil-dev.vercel.app)
+
 > **In one minute:** A web application that analyzes uploaded plant-leaf images with a CNN-based model and presents a predicted disease with supporting guidance.
 >
 > **Who this is for:** Learners and developers exploring computer vision and AI-assisted agriculture.
